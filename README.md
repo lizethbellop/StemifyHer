@@ -14,7 +14,7 @@
   Responsibilities: Backend development (Flask/Python), database design, ML recommendation system, API integration, deployment, security.
 - **Person 2** – Frontend Developer & UX Designer  
   Responsibilities: UI/UX design, React frontend development, interactive quiz system, responsive design, API integration.
-- **Person 3 (Liz)** – Full-Stack Developer & Systems Analyst  
+- **Person 3** – Full-Stack Developer & Systems Analyst  
   Responsibilities: Full-stack development support, analytics dashboard, gamification system, testing, API connections, UX support, documentation.
 
 ## Development & Collaboration
